@@ -1,4 +1,6 @@
 # Changelog
+## 1.3.9 — 2026-12-22
+- Metadata only: added Marketplace keywords (csv, sql, sqlite, query, tsv, delimited, data, csv query) so the listing is findable by search, and fixed the stale .vsix example filename in the README. No code changes.
 ## 1.3.8 — 2026-11-20
 - Docs: README no longer mentions the removed large-file warning settings.
 ## 1.3.7 — 2026-11-19
